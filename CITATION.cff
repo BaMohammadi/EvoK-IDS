@@ -1,0 +1,43 @@
+
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the following metadata."
+title: "EvoK-IDS: Calibration-Decoupled Explanation-Guided Knowledge Evolution for Retraining-Free DDoS Detection in SDN-IoT Networks"
+type: software
+
+authors:
+  - given-names: Bahareh
+    family-names: Mohammadi
+    affiliation: "Islamic Azad University, North Tehran Branch, Tehran, Iran"
+
+  - given-names: Samira
+    family-names: Akhbarifar
+    affiliation: "Department of Cognitive Computational Science, CT.C, Islamic Azad University, Tehran, Iran"
+    email: samira.akhbarifar@iau.ac.ir
+
+  - given-names: Maliheh
+    family-names: Sabeti
+    affiliation: "Islamic Azad University, North Tehran Branch, Tehran, Iran"
+    email: m.sabeti@iau-tnb.ac.ir
+
+contact:
+  - given-names: Samira
+    family-names: Akhbarifar
+    email: samira.akhbarifar@iau.ac.ir
+
+repository-code: "https://github.com/BaMohammadi/EvoK-IDS"
+url: "https://github.com/BaMohammadi/EvoK-IDS"
+
+version: "1.0.0"
+license: MIT
+
+abstract: "Source code and computational reproducibility package for EvoK-IDS, a calibration-decoupled explanation-guided knowledge evolution framework for retraining-free DDoS detection in SDN-IoT networks."
+
+keywords:
+  - DDoS detection
+  - Software-Defined Networking
+  - Internet of Things
+  - Explainable Artificial Intelligence
+  - Knowledge Evolution
+  - Probability Calibration
+  - Intrusion Detection Systems
+  - Computational Reproducibility
