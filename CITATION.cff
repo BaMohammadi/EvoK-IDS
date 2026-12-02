@@ -28,6 +28,7 @@ repository-code: "https://github.com/BaMohammadi/EvoK-IDS"
 url: "https://github.com/BaMohammadi/EvoK-IDS"
 
 version: "1.0.0"
+doi: "10.5281/zenodo.24764509"
 license: MIT
 
 abstract: "Source code and computational reproducibility package for EvoK-IDS, a calibration-decoupled explanation-guided knowledge evolution framework for retraining-free DDoS detection in SDN-IoT networks."
