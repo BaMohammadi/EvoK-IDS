@@ -1,5 +1,5 @@
 # EvoK-IDS — Research Reproducibility Package
-
+[![DOI](https://zenodo.org/badge/github/1481391025.svg)](https://doi.org/10.5281/zenodo.24764508)
 Calibration-Decoupled Explanation-Guided Knowledge Evolution for Retraining-Free DDoS Detection in SDN-IoT Networks.
 
 **Release v1.0.0 — Checkpoint-based computational reproducibility verified in Kaggle.**
