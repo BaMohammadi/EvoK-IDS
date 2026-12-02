@@ -1,0 +1,37 @@
+Knowledge_Base,Unit_Index,Rule_ID,Method,Feature,Feature_Index,Operator,Threshold,Delta,Initial_Credibility,Initial_Active
+Probability-Guided | Top-K,0,K0002,Probability-Guided,Base Probability,0,<=,2.940426566055976e-05,-0.9999993356252049,0.5,True
+Probability-Guided | Top-K,1,K0001,Probability-Guided,Base Probability,0,<=,2.036652404058259e-05,-0.9999993356252049,0.5,True
+Probability-Guided | Diverse,0,K0002,Probability-Guided,Base Probability,0,<=,2.940426566055976e-05,-0.9999993356252049,0.5,True
+Probability-Guided | Diverse,1,K0001,Probability-Guided,Base Probability,0,<=,2.036652404058259e-05,-0.9999993356252049,0.5,True
+Feature-Guided | Top-K,0,K0072,Feature-Guided,Fwd IAT Tot,19,<=,0.0,0.20674859881114913,0.5,True
+Feature-Guided | Top-K,1,K0083,Feature-Guided,Fwd IAT Max,22,<=,0.0,0.20674859881114913,0.5,True
+Feature-Guided | Top-K,2,K0076,Feature-Guided,Fwd IAT Mean,20,<=,0.0,0.20674859881114913,0.5,True
+Feature-Guided | Top-K,3,K0058,Feature-Guided,Flow IAT Std,16,<=,0.0,0.2066014624004145,0.5,True
+Feature-Guided | Top-K,4,K0012,Feature-Guided,Tot Fwd Pkts,1,<=,1.0,0.20652745159358682,0.5,True
+Feature-Guided | Top-K,5,K0158,Feature-Guided,Subflow Fwd Pkts,48,<=,1.0,0.20652745159358682,0.5,True
+Feature-Guided | Top-K,6,K0087,Feature-Guided,Fwd IAT Min,23,<=,0.0,0.1925238773178253,0.5,True
+Feature-Guided | Top-K,7,K0082,Feature-Guided,Fwd IAT Std,21,>,117259.06705115299,-0.9999993356252049,0.5,True
+Feature-Guided | Diverse,0,K0072,Feature-Guided,Fwd IAT Tot,19,<=,0.0,0.20674859881114913,0.5,True
+Feature-Guided | Diverse,1,K0058,Feature-Guided,Flow IAT Std,16,<=,0.0,0.2066014624004145,0.5,True
+Feature-Guided | Diverse,2,K0082,Feature-Guided,Fwd IAT Std,21,>,117259.06705115299,-0.9999993356252049,0.5,True
+Feature-Guided | Diverse,3,K0081,Feature-Guided,Fwd IAT Std,21,>,20020.270782384538,-0.9999993356252049,0.5,True
+Feature-Guided | Diverse,4,K0080,Feature-Guided,Fwd IAT Std,21,>,543.765114732455,-0.9999993356252049,0.5,True
+Feature-Guided | Diverse,5,K0120,Feature-Guided,Fwd Pkts/s,32,>,20.22595278684735,0.8270013358882652,0.5,True
+Feature-Guided | Diverse,6,K0013,Feature-Guided,Tot Fwd Pkts,1,>,3.0,-0.9999993356252049,0.5,True
+Feature-Guided | Diverse,7,K0179,Feature-Guided,Active Mean,54,>,0.0,-0.9999993356252049,0.5,True
+XAI-Guided | Top-K,0,K0228,XAI-Guided,Flow IAT Std,16,<=,-0.011458036489784718,0.16331259218777744,0.5,True
+XAI-Guided | Top-K,1,K0244,XAI-Guided,Fwd IAT Tot,19,>,-0.002787930192425847,0.11777245677012226,0.5,True
+XAI-Guided | Top-K,2,K0223,XAI-Guided,Flow IAT Mean,15,<=,-0.042979899793863297,0.6292538984389038,0.5,True
+XAI-Guided | Top-K,3,K0284,XAI-Guided,Down/Up Ratio,44,<=,-0.00011896076466655359,0.43061094867621513,0.5,True
+XAI-Guided | Top-K,4,K0285,XAI-Guided,Down/Up Ratio,44,<=,-0.00011687268852256238,0.42933105283399364,0.5,True
+XAI-Guided | Top-K,5,K0199,XAI-Guided,Tot Fwd Pkts,1,<=,-0.7156435251235962,-0.9999993356252049,0.5,True
+XAI-Guided | Top-K,6,K0290,XAI-Guided,Subflow Fwd Pkts,48,<=,-0.19205869734287262,-0.9999993356252049,0.5,True
+XAI-Guided | Top-K,7,K0280,XAI-Guided,Bwd Pkts/s,33,<=,-0.5081465840339661,0.869129378321119,0.5,True
+XAI-Guided | Diverse,0,K0228,XAI-Guided,Flow IAT Std,16,<=,-0.011458036489784718,0.16331259218777744,0.5,True
+XAI-Guided | Diverse,1,K0244,XAI-Guided,Fwd IAT Tot,19,>,-0.002787930192425847,0.11777245677012226,0.5,True
+XAI-Guided | Diverse,2,K0223,XAI-Guided,Flow IAT Mean,15,<=,-0.042979899793863297,0.6292538984389038,0.5,True
+XAI-Guided | Diverse,3,K0284,XAI-Guided,Down/Up Ratio,44,<=,-0.00011896076466655359,0.43061094867621513,0.5,True
+XAI-Guided | Diverse,4,K0285,XAI-Guided,Down/Up Ratio,44,<=,-0.00011687268852256238,0.42933105283399364,0.5,True
+XAI-Guided | Diverse,5,K0199,XAI-Guided,Tot Fwd Pkts,1,<=,-0.7156435251235962,-0.9999993356252049,0.5,True
+XAI-Guided | Diverse,6,K0290,XAI-Guided,Subflow Fwd Pkts,48,<=,-0.19205869734287262,-0.9999993356252049,0.5,True
+XAI-Guided | Diverse,7,K0280,XAI-Guided,Bwd Pkts/s,33,<=,-0.5081465840339661,0.869129378321119,0.5,True

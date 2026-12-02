@@ -1,0 +1,2 @@
+# Dataset
+Original notebook uses Kaggle dataset `tharinduyasarathna/aseados-sdn-iot`: https://www.kaggle.com/datasets/tharinduyasarathna/aseados-sdn-iot . Obtain the original CSV, preserve row order and record dataset version and SHA-256. Expected original shape 457044 × 84; retained binary subset 312262. Dataset bytes and original checksum are not available in this package. No dataset redistribution rights are assumed.

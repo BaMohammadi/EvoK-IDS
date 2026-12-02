@@ -1,0 +1,2 @@
+# Artifacts
+The two replay input checkpoints and their SHA-256 manifest are included, along with the historical 10E output checkpoint. These are trusted-source-only joblib/pickle artifacts. Frozen detector, preprocessing, full partition arrays and complete upstream backup are not included. Historical recovery scripts may require those missing files. Confirm dataset-derived artifact redistribution rights before publishing.
