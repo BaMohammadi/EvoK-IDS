@@ -1,8 +1,8 @@
-# EvoK-IDS — reproducibility package v4
+# EvoK-IDS — Research Reproducibility Package
 
 Calibration-Decoupled Explanation-Guided Knowledge Evolution for Retraining-Free DDoS Detection in SDN-IoT Networks.
 
-**Release candidate — checkpoint replay verified in Kaggle; public release approval pending.**
+**Release v1.0.0 — Checkpoint-based computational reproducibility verified in Kaggle.**
 
 Experiment 10E was replayed in a separate Python process in the original Kaggle notebook environment. The researcher reported exact agreement of all seven CSV tables (291 rows) and a primary log-loss gain of 0.000785025325. See [validation record](docs/VALIDATION.md). This is not a fresh-environment or raw-data reproduction, nor an untouched Test evaluation.
 
@@ -31,5 +31,10 @@ On Windows activate with `.venv\Scripts\activate`. Fresh installation has not be
 
 For historical notebooks, additional dependencies are listed in `requirements-notebook.txt`; these are not fully pinned. The raw dataset and full upstream artifact archive are not included.
 
-## Citation and release permissions
-The manuscript title is given above. Author list, citation metadata, code license and redistribution permission for derived dataset artifacts must be approved before public release. No license is granted by this draft. See `docs/RELEASE_CHECKLIST.md`.
+## Citation and Licensing
+
+Citation metadata is provided in CITATION.cff.
+
+The EvoK-IDS software is licensed under the MIT License.
+Dataset-derived artifacts are distributed under CC BY 4.0.
+See DATA_LICENSE.md for attribution and licensing details.
